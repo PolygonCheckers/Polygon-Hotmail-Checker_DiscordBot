@@ -4,7 +4,7 @@
 Open-sourced for archival purposes. No future updates. Credit Polygon if used.
 
 ## What is Hotmail Checker - Polygon?
-Polygon's multi-email checker (Hotmail/Outlook focus). Detects linked services across 200+ platforms via Discord bot interface.
+Polygon's multi-email checker (Hotmail/Outlook focus). Detects linked services across 200+ platforms.
 
 ## Features
 - Checks Hotmail/Outlook + many other providers
@@ -13,7 +13,6 @@ Polygon's multi-email checker (Hotmail/Outlook focus). Detects linked services a
 - Single & bulk file checking
 - Discord slash commands + webhook forwarding
 - Per-user session folders
-- Cooldown & role/channel restrictions
 
 ## How to Install
 1. Install Python 3.10+
@@ -21,6 +20,6 @@ Polygon's multi-email checker (Hotmail/Outlook focus). Detects linked services a
 3. `cd` into the folder
 4. `pip install -r requirements.txt`
 5. Edit bot token in the script
-6. Run: `python bot.py`
+6. Run: `python main.py`
 
 Dependencies are in `requirements.txt`
